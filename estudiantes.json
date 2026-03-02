@@ -1,0 +1,80 @@
+[
+    {
+        "documento": "12345678",
+        "nombre": "Juan",
+        "correo": "juan@gmail.com",
+        "edad":21,
+        "direccion": {
+            "calle": "Calle 22",
+            "numero": 123,
+            "ciudad": "Bogotá"
+        },
+        "departamento":"arquitectura",
+        "codigo":"12345678",
+        "cursos":"sistemas de informacion, diseño"
+    },
+
+    {
+        "documento": "2345678",
+        "nombre": "Maria",
+        "correo": "maria@gmail.com",
+        "edad":21,
+        "direccion": {
+            "calle": "Calle 4",
+            "numero": 456,
+            "ciudad": "Medellín",
+            "pais": "Colombia",
+            "codigo_postal": "05001"
+        },
+        "departamento":"sistemas",
+        "codigo":"56789012",
+        "cursos":"programacion, bases de datos, redes"
+    },
+
+    {
+        "documento": "87654321",
+        "nombre": "Valentina",
+        "correo": "valentina07@gmail.com",
+        "edad":30,
+        "direccion": {
+            "calle": "Calle 10",
+            "numero": 789
+        },
+        "departamento":"diseño",
+        "codigo":"87654321",
+        "cursos":"diseño, arquitectura, historia del arte, fotografia"
+    },
+
+    {
+        "documento": "12345678",
+        "nombre": "Andrés",
+        "correo": "andres003@gmail.com",
+        "edad":27,
+        "direccion": {
+            "calle": "Calle 7",
+            "numero": 321,
+            "ciudad": "La Paz",
+            "pais": "Bolivia",
+            "codigo_postal": "00001",
+            "quadrante": "norte"
+        },
+        "departamento":"psicologia",
+        "codigo":"34567890",
+        "cursos":"psicologia, sociologia, antropologia, filosofia, historia, literatura"
+    },
+
+    {
+        "documento": "98765432",
+        "nombre": "Sofia",
+        "correo": "sofia23@gmail.com",
+        "edad":32,
+        "direccion": {
+            "calle": "kilometro 5",
+            "numero": 654,
+            "ciudad": "La Habana",
+            "pais": "Cuba"
+        },        
+        "codigo":"98765432",
+        "cursos":"literatura, historia, filosofia, sociologia, pseudociencia"
+    }
+]
