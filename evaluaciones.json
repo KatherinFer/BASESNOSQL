@@ -1,0 +1,38 @@
+[
+  {
+    "curso": "Introducción a la Programación",
+    "calificacion": 4.5,
+    "comentario": "Curso muy claro y fácil de entender",
+    "recomienda": true
+  },
+  {
+    "estudiante": "1032456789",
+    "curso": "Desarrollo Web con HTML y CSS",
+    "puntuacion": 5,
+    "aspectos_positivos": "Buen material y ejercicios prácticos",
+    "aspectos_mejorar": "Más ejemplos de proyectos"
+  },
+  {
+    "curso": "JavaScript Avanzado",
+    "nivel_dificultad": "Alto",
+    "duracion_real": "32 horas",
+    "satisfaccion": "Alta"
+  },
+  {
+    "estudiante": "1029384756",
+    "curso": "Bases de Datos con MongoDB",
+    "calificacion": 4,
+    "comentario": "Muy útil para aprender NoSQL",
+    "fechaEvaluacion": "2026-03-06",
+    "recomendado_para": "Desarrolladores backend"
+  },
+  {
+    "curso": "Introducción al Desarrollo de Apps Móviles",
+    "valoracion": 3.8,
+    "opiniones": [
+      "Contenido interesante",
+      "Podría incluir más prácticas"
+    ],
+    "plataforma": "Virtual"
+  }
+]

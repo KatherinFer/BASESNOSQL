@@ -1,0 +1,62 @@
+[
+  {
+    "nombre": "Introducción a la Programación",
+    "categoria": "Programación",
+    "nivel": "Básico",
+    "precio": 200000,
+    "duracion": "20 horas",
+    "instructor": {
+      "nombre": "Carlos Ramírez",
+      "especialidad": "Desarrollo de Software",
+      "experiencia": 5
+    }
+  },
+  {
+    "nombre": "Desarrollo Web con HTML y CSS",
+    "categoria": "Desarrollo Web",
+    "nivel": "Básico",
+    "precio": 100000,
+    "duracion": "25 horas",
+    "instructor": {
+      "nombre": "Laura Méndez",
+      "especialidad": "Frontend",
+      "experiencia": 6
+    }
+  },
+  {
+    "nombre": "JavaScript Avanzado",
+    "categoria": "Programación",
+    "nivel": "Avanzado",
+    "precio": 200000,
+    "duracion": "30 horas",
+    "instructor": {
+      "nombre": "Andrés Torres",
+      "especialidad": "JavaScript",
+      "experiencia": 8
+    }
+  },
+  {
+    "nombre": "Bases de Datos con MongoDB",
+    "categoria": "Bases de Datos",
+    "nivel": "Intermedio",
+    "precio": 250000,
+    "duracion": "28 horas",
+    "instructor": {
+      "nombre": "Mariana López",
+      "especialidad": "Bases de Datos NoSQL",
+      "experiencia": 7
+    }
+  },
+  {
+    "nombre": "Introducción al Desarrollo de Apps Móviles",
+    "categoria": "Desarrollo Móvil",
+    "nivel": "Intermedio",
+    "precio": 200000,
+    "duracion": "35 horas",
+    "instructor": {
+      "nombre": "Juan Pérez",
+      "especialidad": "Android",
+      "experiencia": 9
+    }
+  }
+]

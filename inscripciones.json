@@ -1,0 +1,65 @@
+[
+  {
+    "documentoIdentificacion": "1032456789",
+    "curso": "Introducción a la Programación",
+    "fechaInscripcion": "2026-03-01",
+    "estado": "Activa",
+    "pago": {
+      "metodo": "Tarjeta",
+      "monto": 50,
+      "estadoPago": "Pagado"
+    }
+  },
+  {
+    "documentoIdentificacion": "1098765432",
+    "curso": "Desarrollo Web con HTML y CSS",
+    "fechaInscripcion": "2026-02-25",
+    "estado": "Pendiente",
+    "pago": {
+      "metodo": "Transferencia",
+      "monto": 60,
+      "estadoPago": "Pendiente",
+      "referencia": "TRX458721"
+    }
+  },
+  {
+    "documentoIdentificacion": "1029384756",
+    "curso": "JavaScript Avanzado",
+    "fechaInscripcion": "2026-02-28",
+    "estado": "Activa",
+    "pago": {
+      "metodo": "Efectivo",
+      "monto": 80,
+      "estadoPago": "Pagado",
+      "fechaPago": "2026-02-28"
+    },
+    "observaciones": "Estudiante solicitó material adicional"
+  },
+  {
+    "documentoIdentificacion": "1012345678",
+    "curso": "Bases de Datos con MongoDB",
+    "fechaInscripcion": "2026-03-03",
+    "estado": "Cancelada",
+    "pago": {
+      "metodo": "Tarjeta",
+      "monto": 75,
+      "estadoPago": "Reembolsado",
+      "fechaPago": "2026-03-01",
+      "codigoTransaccion": "TXN998877"
+    }
+  },
+  {
+    "documentoIdentificacion": "1001122334",
+    "curso": "Introducción al Desarrollo de Apps Móviles",
+    "fechaInscripcion": "2026-03-05",
+    "estado": "Activa",
+    "pago": {
+      "metodo": "Nequi",
+      "monto": 90,
+      "estadoPago": "Pagado",
+      "fechaPago": "2026-03-05"
+    },
+    "comentarios": "Pago realizado desde app móvil",
+    "modalidad": "Virtual"
+  }
+]
